@@ -27,8 +27,8 @@ How to contribute to the translations of this project. A web browser, the ROM of
 
 1. Press `Submit`. The page lists the drafts; `Notes for the reviewers` is optional.
 2. Press `Open a GitHub issue with these changes`. A long submission downloads as a JSON file: drag it into `Export file` on the form. Drag each downloaded picture into `Pictures`.
-3. Submit the issue. A check answers on it: a pull request with the changes, or the reason they were not applied. Editing the issue text runs the check again.
-4. A maintainer reviews the pull request and merges it. The merged changes enter the next release of the language.
+3. Submit the issue. The maintainers of the project receive the changes with it.
+4. A maintainer applies the changes, and the issue closes. The applied changes enter the next release of the language.
 
 | Submitted | Written into |
 | --- | --- |
@@ -38,7 +38,7 @@ How to contribute to the translations of this project. A web browser, the ROM of
 | notes for translators | the note files, as proposals a reviewer accepts or declines |
 
 - Limits: 50 note changes per submission, 4,000 characters per text, 8 evidence captures per note of at most 3 MiB each, 5 MiB per export.
-- A refused submission receives an answer on the issue with the reason.
+- A submission that cannot be applied receives an answer on the issue with the reason.
 
 ## Add a language
 
@@ -74,10 +74,10 @@ A text is untranslated, translated or approved.
 | Status | Meaning | In a release |
 | --- | --- | --- |
 | untranslated | no translation yet | the game shows the original text |
-| translated | a maintainer merged the translation | yes |
+| translated | a maintainer took the translation into the project | yes |
 | approved | the text was part of a version whose playtest was reported, or it passed the review of the project | yes |
 
-- Merging the pull request is the review of a contribution. A pull request merges with every check passed.
+- Taking a contribution into the project is its review: a maintainer applies a submission or merges a pull request. A pull request merges with every check passed.
 - Pull requests merge by rebase only: each commit reaches the default branch with its message unchanged.
 - A playtest of a released version is reported with the `Playtest report` issue form: the language, the version and what was played. A maintainer then marks approved the translated texts that have not changed since that version.
 - A later change of an approved text stays approved.
@@ -97,7 +97,7 @@ type(scope): summary (#N)
 - The optional body follows one blank line, in lines of at most 15 words, usually a list of `- ` lines.
 - The rules in full, with examples: the `CONTRIBUTING.md` of the toolkit repository.
 
-An editor submission needs none of this: the check writes its commit.
+An editor submission needs none of this: the maintainer's command writes its commit.
 
 ## License
 
