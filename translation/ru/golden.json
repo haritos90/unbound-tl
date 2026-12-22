@@ -12,7 +12,7 @@
  },
  "inputs": {
   "base_sha1": "b4776b82a4c7915d0fadeaa27e013523f99dfd94",
-  "toolkit_version": "2.24.6",
+  "toolkit_version": "2.26.0",
   "tracked_sha256": "589115bbab1887bf69b852591472c4687a2787a99f4e7cac95d91f7b1044f471",
   "translation_version": "1.0.8"
  },
