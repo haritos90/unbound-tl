@@ -1,0 +1,11 @@
+{
+ "schema": 1,
+ "profile": "unbound-2.1.1.1",
+ "language": "ru",
+ "version": "1.0.8",
+ "release_label": "RU by gen3tl",
+ "notes": [
+  "The door password of Vivill Warehouse is a Russian word of five letters, typed with a capital first letter; the five grunts give its Cyrillic letters.",
+  "The scientist at the door states the case of the first letter before the keyboard opens and repeats it after a wrong word."
+ ]
+}

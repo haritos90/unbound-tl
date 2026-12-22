@@ -20,6 +20,26 @@
       "names_sha256": "710a101cbe265d53d1cafa44d18782a974ca37db4de9aabedc31cc76a572d410",
       "notes": "unbound-2.1.1.1/ru/1.0.7.notes.json",
       "notes_sha256": "8d850a01dc918ba1c00484303b7e333b0b33de9f8e7833da13ae753ce0669222"
+    },
+    {
+      "profile": "unbound-2.1.1.1",
+      "profile_name": "Pokemon Unbound 2.1.1.1",
+      "language": "ru",
+      "version": "1.0.8",
+      "source_sha1": "b4776b82a4c7915d0fadeaa27e013523f99dfd94",
+      "source_size": 33554432,
+      "result_sha1": "bc72e844fd2d0d058b28f7e8df0e6384a41bd6c4",
+      "result_size": 33554432,
+      "patch": "unbound-2.1.1.1/ru/1.0.8.ups",
+      "patch_sha256": "99de0f84aa57d713a8d5d8b8d800b461210700de095264cfdbc87a86b2841234",
+      "patch_size": 1347044,
+      "output": "Pokemon Unbound 2.1.1.1 [RU by gen3tl].gba",
+      "release_tag": "ru-v1.0.8",
+      "release_asset": "Pokemon.Unbound.2.1.1.1.RU.by.gen3tl.ups",
+      "names": "unbound-2.1.1.1/ru/1.0.8.names.json",
+      "names_sha256": "56dde4e3bcbdfdfa340c9b9f13df1009501ab644ee0649db8055f9e4557d8996",
+      "notes": "unbound-2.1.1.1/ru/1.0.8.notes.json",
+      "notes_sha256": "238fe3bb38d14c4b3c6542d3acc6d97698d77ae7d14ac3656c173f59475bda77"
     }
   ]
 }
