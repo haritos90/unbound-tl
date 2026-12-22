@@ -4115,3 +4115,16 @@ guidance = ["Keep any required separator in this fragment; the inserted name doe
 facts = ["The printer concatenates this prefix directly before a nickname or species name.", "A trailing space contributes to insertion advance even when it is invisible at the end of the source entry."]
 evidence = [{ "method" = "static", "verification" = "recorded", "locations" = [{ "kind" = "rom_offset", "value" = 10798656, "label" = "Battle prefix literal" }] }]
 status = "unreviewed"
+
+[[note]]
+id = "note:012ef5f1-d209-4726-b3fc-847422ea7d82"
+subject = { kind = "entry", id = "map:1.105/npc:2/6" }
+scope = { kind = "shared" }
+binding = { kind = "entry", id = "map:1.105/npc:2/6", source_sha256 = "1759c94af8b143d2a7d45e496ad01dab53c02907cdc483f029dac742b7c8aea4" }
+guidance = ["This text is the stored door password: the door script compares the typed word with it byte for byte.", "Keep it within 5 characters that the naming screen of the language types.", "The related lines each give one of its letters; keep those letters and this text in step.", "Where the word holds letters outside A-Z, the lines of the scientist state the case to type."]
+facts = ["The door script opens the password screen for a word of up to 5 characters, loads this text and calls the comparison routine.", "The routine lowers the Latin capitals of the typed word and compares the result with this text byte for byte; every other letter is compared as typed.", "The password screen opens on the capitals page of the keyboard and stays on it after the first letter.", "A save file holds the count of learned letters and the flag of the open door; the typed word stays in a string buffer."]
+evidence = [{ method = "static", verification = "recorded", locations = [{ kind = "rom_offset", value = 32100182, label = "door script" }, { kind = "rom_offset", value = 32100223, label = "password screen call" }, { kind = "cpu_address", value = 166500956, label = "comparison routine" }] }, { method = "runtime", verification = "recorded", measurements = [{ name = "typed words compared with the stored text", value = 4, unit = "count" }] }]
+related_subjects = [{ kind = "entry", id = "map:1.105/npc:2/0" }, { kind = "entry", id = "map:1.105/npc:2/5" }, { kind = "entry", id = "map:1.105/npc:2/7" }, { kind = "entry", id = "map:1.105/npc:2/8" }, { kind = "entry", id = "map:1.103/npc:4/2" }, { kind = "entry", id = "map:1.103/npc:4/3" }, { kind = "entry", id = "map:1.103/npc:9/10" }, { kind = "entry", id = "map:1.103/npc:3/4" }, { kind = "entry", id = "map:1.103/npc:10/9" }, { kind = "entry", id = "map:1.103/npc:17/11" }, { kind = "entry", id = "map:1.104/npc:1/0" }]
+status = "unreviewed"
+author = "maintainer"
+created = "2026-12-22T12:00:00+00:00"
