@@ -28042,12 +28042,17 @@ speaker:grunt-lor	map:1.101/mapscript:1/10	gent.plur	адептов	yes	form onl
 speaker:grunts-lor	map:1.101/mapscript:1/10	gent.sing	адептов	yes	form only
 proper-noun:the-shadows	map:1.101/mapscript:1/14	gent.sing	Теней	yes	yes
 proper-noun:shadows	map:1.101/mapscript:1/14	gent.sing	Теней	yes	yes
+term:password	map:1.105/npc:2/0	nomn.sing	пароль	no	yes
+term:password~2	map:1.105/npc:2/0	nomn.sing	пароль	no	other row
+move:x	map:1.105/npc:2/5	nomn.sing	-	no	form only
+ability:x~2	map:1.105/npc:2/5	nomn.sing	-	no	form only
+type:x~2	map:1.105/npc:2/5	nomn.sing	-	no	form only
+character:aklove	map:1.105/npc:2/6	nomn.sing	Эклав	no	form only
 term:password	map:1.105/npc:2/7	nomn.sing	пароль	yes	yes
 term:password~2	map:1.105/npc:2/7	nomn.sing	пароль	yes	other row
 move:x	map:1.105/npc:2/8	nomn.sing	-	no	form only
 ability:x~2	map:1.105/npc:2/8	nomn.sing	-	no	form only
 type:x~2	map:1.105/npc:2/8	nomn.sing	-	no	form only
-term:previous	map:1.105/npc:2/8	femn.nomn.sing	последняя	no	form only
 character:zeph	map:1.105/npc:2/13	nomn.sing	Зеф	yes	yes
 trainer-class:scientist	map:1.105/npc:2/15	nomn.sing	учёный	yes	form only
 speaker:scientist	map:1.105/npc:2/15	nomn.sing	учёный	yes	form only
