@@ -1,8 +1,8 @@
 {
  "identifiers": {
   "build/context.json": "4e8e223f17a356cad05e26750b2b50425cfb9ed36adbb666da5e90e43897788b",
-  "build/editor/unbound-2.1.1.1/ru": "8b476a27d8dae606ba3a67896f0e013ee59f39e8d22483d09c7abf42006ace81",
-  "build/editor/unbound-2.1.1.1/shared": "ddec6e595609e50f21f20ef54b61c6be3c53ce0a228cf25ae82e0829551959d1",
+  "build/editor/unbound-2.1.1.1/ru": "fce14fbfa51fa68f31a7d8c3cf56e3f8baf724a387f1df2405426712d50c4a09",
+  "build/editor/unbound-2.1.1.1/shared": "76b729e8015c5d6a8d16fde37a15f12b9b1f6eaa4e13071ba532f02d8063a214",
   "build/inventory.json": "afbdb03b6c11824639b68c654d648c6ac34fdadfb92e4d0798269bcd1538ede7",
   "build/pokedex/unbound-2.1.1.1": "e13e501afdfcb24308c140b8aad2d385ddfed35d24968ec7b842bb7c6529202b",
   "build/reach.json": "4e469d6ab41c2bc4997cc4c11240d83b40e6e41f805dc06963f4dc9d6ef9f89a",
@@ -13,16 +13,16 @@
  "inputs": {
   "base_sha1": "b4776b82a4c7915d0fadeaa27e013523f99dfd94",
   "toolkit_version": "2.24.6",
-  "tracked_sha256": "fbe6bda3976a4c233d5c17cfa8fb953857d90491fc2b126eb1882b9c10087196",
-  "translation_version": "1.0.7"
+  "tracked_sha256": "589115bbab1887bf69b852591472c4687a2787a99f4e7cac95d91f7b1044f471",
+  "translation_version": "1.0.8"
  },
  "language": "ru",
  "outputs": {
-  "build/Pokemon Unbound 2.1.1.1 [RU by gen3tl].gba": "2073575eee02980f44c3835403e71ca5a9d1445a33e80b80906b82ebf675bdca",
-  "build/Pokemon Unbound 2.1.1.1 [RU by gen3tl].ups": "fbef7eab5757214714b9653f1633ad06ef8ffe9c333b53e213eb14aa8e311863",
+  "build/Pokemon Unbound 2.1.1.1 [RU by gen3tl].gba": "cce5433727408adf89e5523646eebaac020aa327c5dd52771ee3db58127bd517",
+  "build/Pokemon Unbound 2.1.1.1 [RU by gen3tl].ups": "99de0f84aa57d713a8d5d8b8d800b461210700de095264cfdbc87a86b2841234",
   "build/context.json": "06323ec8f4e7e32d0adb6fd96a008ca5e40cfc65574e6873393a9142c0156bbc",
-  "build/editor/unbound-2.1.1.1/ru": "511750c1789cf5b350c36773813747254e8c6d111e05b65a5f73693d63fad769",
-  "build/editor/unbound-2.1.1.1/shared": "6c2bf0caec73c8505d78b6ffa1ac55da9d1d11ce522e4b33a7b1652e02d8540d",
+  "build/editor/unbound-2.1.1.1/ru": "b61881820fb50430ac2dce8c9125182396f74ea0c41cbb54cd4e9053dfde3074",
+  "build/editor/unbound-2.1.1.1/shared": "dcdb8ad57062a3f2b7563fb230e0dc077a63f80aabeddd9e98c5205b9a71adc8",
   "build/inventory.json": "e5ec1d56cb3dabe32d8108d1b7daf179efce96022668892631152f14be300177",
   "build/pokedex/unbound-2.1.1.1": "0845fa0d637173e86a02bf833ee7220f02010fd99527bcb1ca5ed3bd615d533e",
   "build/reach.json": "e575f60aa82dd429ea1eb4301fd893b10b73dcaf752d9f4e4ac4eb7a3bef0a00",
